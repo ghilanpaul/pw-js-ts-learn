@@ -1,0 +1,23 @@
+{
+  "name": "pw-js-ts-learn",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghilanpaul/pw-js-ts-learn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ghilanpaul/pw-js-ts-learn/issues"
+  },
+  "homepage": "https://github.com/ghilanpaul/pw-js-ts-learn#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2"
+  }
+}
